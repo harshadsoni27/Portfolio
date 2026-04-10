@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.main-1{
+    background-image: url('img/bg-img-1.jpg');
+    height: 55vh;
+    width: 95vw;
+    margin: auto;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    padding: 70px;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: bottom;
+
+}
+.img{
+    display: inline;
+}
+.main-1-h1{
+    font-size: 30px;
+}
+.main-1-p{
+    font-size: 20px;
+}
+ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    font-size: 22px;
+    cursor: pointer;
+    
+}
+.btn-2:hover{
+    background-color: #2F956D;
+    color: white;
+}
+.main-2{
+
+    width: 50%;
+    margin: auto;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 23px;
+   
+}
+.main-2-h1{
+    font-size: 33px;
+}
+.main-2-p{
+    font-size: 18px;
+    color: gray;
+}
+.main-2-2{
+
+    width: 28%;
+    margin: auto;
+    margin-top: 50px;
+   
+}
+.btn{
+    color: #2F956D;
+    padding: 7px 20px;
+    font-size: 18px;
+    background: transparent;
+    border:  1px solid #2F956D ;
+     margin-left: 20px;
+     cursor: pointer;
+}
+.btn-1{
+    background-color: #2F956D;
+    color: aliceblue;
+}
+.main-3{
+    width: 95vw;
+    margin: auto;
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+
+}
+.div-250{
+    width: 250px;
+    
+    
+}
+.main-3-h2{
+    color:  #1A6692;
+    font-size: 27px;
+    margin-bottom: 10PX;
+}
+.main-3-p{
+    color: rgb(93, 90, 90);
+    margin-bottom: 20PX;
+}
+.main-3-h3{
+    color: #2F956D;
+    font-size: 25PX;
+    margin-bottom: 30PX;
+}
+.main-4{
+    width: 95vw;
+    display: flex;
+}
+.main-4-2{
+    width: 45%;
+    line-height: 25px;
+    margin: auto;
+}
+.main-4-2-h2{
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+.main-4-2-p{
+    font-size: 18px;
+}
+.main-4-2-btn{
+    padding: 10px 30px;
+    margin-top: 40px;
+    margin-left: 70%;
+    border: 1px solid gray;
+    background: transparent;
+    font-size: 18px;
+    color: gray;
+    font-weight: bold;
+}
+.main-5{
+   
+    width: 100%;
+    margin-left: 35%;
+    margin-top: 50px;
+    margin-bottom: 30px;
+    font-size: 22px;
+    color: gray;
+}
